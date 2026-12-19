@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-19T03:01:54+00:00",
+  "n_cases": 40,
+  "labels": {
+    "VIOLATION": 25,
+    "COMPLIANT": 15
+  },
+  "llm": null,
+  "retrieval": {
+    "embedder": "local-tfidf",
+    "n_cases": 40,
+    "hit@1": 0.45,
+    "hit@3": 0.775,
+    "hit@4": 0.8
+  }
+}

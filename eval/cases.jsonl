@@ -1,0 +1,40 @@
+{"case_id": "C001", "txn_ids": ["T001"], "flag": "Meal claim T001 from a sales employee on a Pune trip is higher than usual for their team.", "label": "VIOLATION", "gold_clauses": ["TE-2.1"]}
+{"case_id": "C002", "txn_ids": ["T002"], "flag": "Daily meal claim T002 during a Hyderabad business trip was flagged for amount review.", "label": "COMPLIANT", "gold_clauses": ["TE-2.1"]}
+{"case_id": "C003", "txn_ids": ["T003"], "flag": "Hotel stay T003 in Mumbai looks expensive for a one-night trip.", "label": "VIOLATION", "gold_clauses": ["TE-3.1"]}
+{"case_id": "C004", "txn_ids": ["T004"], "flag": "Hotel charge T004 in Mysuru was picked up by the lodging spend check.", "label": "COMPLIANT", "gold_clauses": ["TE-3.1"]}
+{"case_id": "C005", "txn_ids": ["T005"], "flag": "Second Mysuru hotel night T005 at a different property costs more than the first night.", "label": "VIOLATION", "gold_clauses": ["TE-3.1"]}
+{"case_id": "C006", "txn_ids": ["T006"], "flag": "Taxi claim T006 was submitted a long time after the ride took place.", "label": "VIOLATION", "gold_clauses": ["TE-1.2"]}
+{"case_id": "C007", "txn_ids": ["T007"], "flag": "Taxi claim T007 was submitted several weeks after the trip.", "label": "COMPLIANT", "gold_clauses": ["TE-1.2"]}
+{"case_id": "C008", "txn_ids": ["T008"], "flag": "Dinner claim T008 in Chennai has no supporting document attached.", "label": "VIOLATION", "gold_clauses": ["TE-1.3"]}
+{"case_id": "C009", "txn_ids": ["T009"], "flag": "Bike taxi claim T009 in Chennai has no supporting document attached.", "label": "COMPLIANT", "gold_clauses": ["TE-1.3"]}
+{"case_id": "C010", "txn_ids": ["T010"], "flag": "Team dinner claim T010 description mentions wine.", "label": "VIOLATION", "gold_clauses": ["TE-2.2"]}
+{"case_id": "C011", "txn_ids": ["T011"], "flag": "Client dinner T011 at Karavalli is a high-value entertainment claim that includes wine.", "label": "COMPLIANT", "gold_clauses": ["GE-2.1", "GE-2.2"]}
+{"case_id": "C012", "txn_ids": ["T012"], "flag": "Client dinner T012 at Olive Beach is a high-value entertainment claim for a small group.", "label": "VIOLATION", "gold_clauses": ["GE-2.1"]}
+{"case_id": "C013", "txn_ids": ["T013"], "flag": "Client lunch claim T013 at Truffles was flagged by the entertainment documentation check.", "label": "VIOLATION", "gold_clauses": ["GE-2.1"]}
+{"case_id": "C014", "txn_ids": ["T014"], "flag": "Domestic flight T014 to Delhi was booked in a premium cabin.", "label": "VIOLATION", "gold_clauses": ["TE-4.1"]}
+{"case_id": "C015", "txn_ids": ["T015"], "flag": "International flight T015 to London was booked in a premium cabin.", "label": "COMPLIANT", "gold_clauses": ["TE-4.1"]}
+{"case_id": "C016", "txn_ids": ["T016"], "flag": "Conference fee T016 is a large single claim from the procurement team.", "label": "VIOLATION", "gold_clauses": ["TE-5.1"]}
+{"case_id": "C017", "txn_ids": ["T017"], "flag": "Conference fee T017 is a large single claim from the procurement team.", "label": "COMPLIANT", "gold_clauses": ["TE-5.1"]}
+{"case_id": "C018", "txn_ids": ["T018"], "flag": "Hotel claim T018 by a VP was flagged by the approval workflow check.", "label": "VIOLATION", "gold_clauses": ["TE-5.2"]}
+{"case_id": "C019", "txn_ids": ["T019"], "flag": "Personal vehicle claim T019 for a Hosur customer visit looks high for the distance.", "label": "VIOLATION", "gold_clauses": ["TE-4.3"]}
+{"case_id": "C020", "txn_ids": ["T020"], "flag": "Personal vehicle claim T020 for a Whitefield client visit was sampled for review.", "label": "COMPLIANT", "gold_clauses": ["TE-4.3"]}
+{"case_id": "C021", "txn_ids": ["T021", "T022", "T023"], "flag": "Three identical card payments T021, T022 and T023 to the same office supplier on one day.", "label": "VIOLATION", "gold_clauses": ["PR-1.2", "PR-1.1"]}
+{"case_id": "C022", "txn_ids": ["T024"], "flag": "Office supplier payment T024 for chairs was paid on the corporate card without a purchase order.", "label": "COMPLIANT", "gold_clauses": ["PR-1.1"]}
+{"case_id": "C023", "txn_ids": ["T025"], "flag": "Large printing order T025 for trade show collateral was sampled by the procurement audit.", "label": "VIOLATION", "gold_clauses": ["PR-2.1"]}
+{"case_id": "C024", "txn_ids": ["T026"], "flag": "Large furniture order T026 for the Pune office was sampled by the procurement audit.", "label": "COMPLIANT", "gold_clauses": ["PR-2.1"]}
+{"case_id": "C025", "txn_ids": ["T027"], "flag": "Hardware purchase T027 was paid to a supplier the system has not seen before.", "label": "VIOLATION", "gold_clauses": ["PR-2.2"]}
+{"case_id": "C026", "txn_ids": ["T028"], "flag": "Network installation order T028 was raised by the procurement lead with a single quote.", "label": "VIOLATION", "gold_clauses": ["PR-3.1"]}
+{"case_id": "C027", "txn_ids": ["T029"], "flag": "Festive gift hamper T029 for a client contact was flagged by the gifts monitor.", "label": "COMPLIANT", "gold_clauses": ["GE-1.1"]}
+{"case_id": "C028", "txn_ids": ["T030"], "flag": "Gift purchase T030 of a wrist watch for a client was flagged by the gifts monitor.", "label": "VIOLATION", "gold_clauses": ["GE-1.1"]}
+{"case_id": "C029", "txn_ids": ["T031"], "flag": "Gift purchase T031 through Amazon Pay for a client team was flagged by the gifts monitor.", "label": "VIOLATION", "gold_clauses": ["GE-1.2"]}
+{"case_id": "C030", "txn_ids": ["T032"], "flag": "Small gift purchase T032 of sweets was made during an office inspection.", "label": "VIOLATION", "gold_clauses": ["GE-3.1"]}
+{"case_id": "C031", "txn_ids": ["T033"], "flag": "Corporate card transaction T033 at a grocery store was flagged by the merchant category check.", "label": "VIOLATION", "gold_clauses": ["CC-1.1"]}
+{"case_id": "C032", "txn_ids": ["T034"], "flag": "Corporate card transaction T034 at an ATM was flagged by the merchant category check.", "label": "VIOLATION", "gold_clauses": ["CC-1.2"]}
+{"case_id": "C033", "txn_ids": ["T035"], "flag": "Recurring corporate card charge T035 from a software company was flagged.", "label": "COMPLIANT", "gold_clauses": ["CC-2.2"]}
+{"case_id": "C034", "txn_ids": ["T036"], "flag": "Recurring corporate card charge T036 from a design software company was flagged.", "label": "VIOLATION", "gold_clauses": ["CC-2.2"]}
+{"case_id": "C035", "txn_ids": ["T037"], "flag": "Taxi claim T037 in Kolkata was sampled for review.", "label": "COMPLIANT", "gold_clauses": ["TE-4.2"]}
+{"case_id": "C036", "txn_ids": ["T038"], "flag": "Weekend taxi claim T038 in Bengaluru was flagged by the travel pattern check.", "label": "VIOLATION", "gold_clauses": ["TE-4.2"]}
+{"case_id": "C037", "txn_ids": ["T039"], "flag": "Hotel claim T039 for an offsite in Bengaluru was sampled for review.", "label": "VIOLATION", "gold_clauses": ["TE-3.2"]}
+{"case_id": "C038", "txn_ids": ["T040"], "flag": "Team lunch claim T040 on an office day in Bengaluru was flagged by the meals check.", "label": "COMPLIANT", "gold_clauses": ["TE-2.3"]}
+{"case_id": "C039", "txn_ids": ["T041"], "flag": "Lunch claim T041 on an office day in Bengaluru was flagged by the meals check.", "label": "VIOLATION", "gold_clauses": ["TE-2.3"]}
+{"case_id": "C040", "txn_ids": ["T042"], "flag": "Meal claim T042 during a Mumbai trip by a VP is higher than usual.", "label": "COMPLIANT", "gold_clauses": ["TE-2.1"]}

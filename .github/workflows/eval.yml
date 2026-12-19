@@ -1,0 +1,39 @@
+name: LLM eval
+# Run by hand from the Actions tab. Needs a repository secret named GEMINI_API_KEY.
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Gemini model
+        default: gemini-2.5-flash
+      limit:
+        description: Only the first N cases (blank = all 40)
+        default: ""
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python scripts/seed_db.py
+      - name: Run eval
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LLM_MODEL: ${{ inputs.model }}
+          LLM_RPM: "8"
+        run: |
+          if [ -z "$GOOGLE_API_KEY" ]; then echo "::error::Add a repository secret named GEMINI_API_KEY first"; exit 1; fi
+          LIMIT=""; if [ -n "${{ inputs.limit }}" ]; then LIMIT="--limit ${{ inputs.limit }}"; fi
+          python -m eval.run_eval --modes retrieval baseline agent $LIMIT
+      - run: cat eval/results/results.md >> "$GITHUB_STEP_SUMMARY"
+        if: always()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-results
+          path: eval/results/
