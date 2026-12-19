@@ -21,6 +21,13 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python scripts/seed_db.py
+      # Finished cases are cached between runs, so a run stopped by the free-tier daily limit
+      # continues where it left off when you start it again.
+      - uses: actions/cache@v4
+        with:
+          path: eval/results/cache_*.jsonl
+          key: llm-eval-${{ inputs.model }}-${{ github.run_id }}
+          restore-keys: llm-eval-${{ inputs.model }}-
       - name: Run eval
         env:
           GOOGLE_API_KEY: ${{ secrets.GEMINI_API_KEY }}
